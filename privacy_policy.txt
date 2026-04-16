@@ -1,0 +1,117 @@
+================================================================================
+                        PRIVACY POLICY
+                        Unit Converter Pro
+================================================================================
+
+Last Updated: April 16, 2026
+
+--------------------------------------------------------------------------------
+1. INTRODUCTION
+--------------------------------------------------------------------------------
+
+Unit Converter Pro ("we," "our," or "us") is committed to protecting your 
+privacy. This Privacy Policy explains our practices regarding the collection, 
+use, and disclosure of information when you use our mobile application.
+
+By downloading or using Unit Converter Pro, you agree to the terms of this 
+Privacy Policy.
+
+--------------------------------------------------------------------------------
+2. INFORMATION WE COLLECT
+--------------------------------------------------------------------------------
+
+PERSONAL INFORMATION:
+- We do NOT collect any personal information
+- No account registration required
+- No login or authentication needed
+- No user profiles or personal data stored
+
+NON-PERSONAL INFORMATION:
+- Anonymous usage analytics (app usage statistics)
+- Device information (device type, OS version)
+- Crash reports and performance data
+
+--------------------------------------------------------------------------------
+3. HOW WE USE INFORMATION
+--------------------------------------------------------------------------------
+
+We use collected information to:
+- Improve app performance and user experience
+- Fix bugs and technical issues
+- Understand how users interact with our app
+
+--------------------------------------------------------------------------------
+4. DATA STORAGE AND PROCESSING
+--------------------------------------------------------------------------------
+
+IMPORTANT: All unit conversions are performed locally on your device.
+
+- We do NOT store any of your conversion data
+- All calculations happen in real-time
+- No conversion history is saved
+- No data is transmitted to external servers
+
+--------------------------------------------------------------------------------
+5. THIRD-PARTY SERVICES
+--------------------------------------------------------------------------------
+
+We may use third-party service providers for:
+- Anonymous analytics (usage statistics)
+- Crash reporting and error tracking
+
+These services:
+- Do NOT have access to personal data
+- Do NOT collect identifying information
+- Are bound by their own privacy policies
+
+--------------------------------------------------------------------------------
+6. DATA SECURITY
+--------------------------------------------------------------------------------
+
+We implement appropriate security measures to protect your information:
+- Local processing only
+- No data transmission
+- Secure app architecture
+- Regular security updates
+
+Since we do not collect personal data, there is minimal risk to your privacy.
+
+--------------------------------------------------------------------------------
+7. CHILDREN'S PRIVACY
+--------------------------------------------------------------------------------
+
+Our app is appropriate for users of all ages, including children.
+We do NOT knowingly collect personal information from children under 13.
+No part of our app is designed to attract children.
+
+--------------------------------------------------------------------------------
+8. YOUR RIGHTS
+--------------------------------------------------------------------------------
+
+Since we do not collect personal information, you have:
+- Full functionality without sharing any personal data
+- Complete privacy - no tracking or profiling
+- All conversion data stays on your device
+
+--------------------------------------------------------------------------------
+9. CHANGES TO THIS POLICY
+--------------------------------------------------------------------------------
+
+We may update this Privacy Policy from time to time. Changes will be posted 
+in the app or on our website. Your continued use of the app after any 
+changes constitutes acceptance of the new policy.
+
+--------------------------------------------------------------------------------
+10. CONTACT US
+--------------------------------------------------------------------------------
+
+If you have any questions or concerns about this Privacy Policy, please 
+contact us:
+
+Email: support@unitconverterpro.com
+App: Unit Converter Pro
+Package: com.unitconverter.pro
+
+================================================================================
+                          END OF PRIVACY POLICY
+================================================================================

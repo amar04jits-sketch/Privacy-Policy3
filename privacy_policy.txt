@@ -108,9 +108,9 @@ changes constitutes acceptance of the new policy.
 If you have any questions or concerns about this Privacy Policy, please 
 contact us:
 
-Email: support@unitconverterpro.com
+Email: amar04jits@gmail.com
 App: Unit Converter Pro
-Package: com.unitconverter.pro
+Package: com.unitconversion.pro_app
 
 ================================================================================
                           END OF PRIVACY POLICY
